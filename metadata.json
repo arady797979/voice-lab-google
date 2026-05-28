@@ -1,0 +1,6 @@
+{
+  "name": "Voice & Document Reader",
+  "description": "A fully client-side interactive text-to-speech visualizer applet that handles microphone capture, text pasting, and browser-native audio playback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
